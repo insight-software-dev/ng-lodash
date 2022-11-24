@@ -6,24 +6,24 @@
   "dependencies": {},
   "description": "An Angular module wrapper for lodash",
   "devDependencies": {
-    "grunt": "~1.0.1",
-    "grunt-bower-task": "~0.4.0",
-    "grunt-cli": "~1.2.0",
-    "grunt-contrib-jshint": "~1.1.0",
-    "grunt-contrib-uglify": "~2.0.0",
+    "grunt": "~1.5.3",
+    "grunt-bower-task": "~0.6.2",
+    "grunt-cli": "~1.4.3",
+    "grunt-contrib-jshint": "~3.2.0",
+    "grunt-contrib-uglify": "~5.2.2",
     "grunt-jscs": "~3.0.1",
-    "grunt-karma": "~2.0.0",
+    "grunt-karma": "~4.0.2",
     "grunt-lodash": "~0.5.0",
     "grunt-ngmin": "~0.0.3",
-    "jasmine-core": "~2.5.0",
-    "karma": "~1.4.1",
-    "karma-jasmine": "~1.1.0",
-    "karma-phantomjs-launcher": "~1.0.2",
-    "load-grunt-tasks": "~3.5.0",
-    "lodash-cli": "~4.17.0"
+    "jasmine-core": "~4.5.0",
+    "karma": "~6.4.1",
+    "karma-jasmine": "~5.1.0",
+    "karma-phantomjs-launcher": "~1.0.4",
+    "load-grunt-tasks": "~5.1.0",
+    "lodash-cli": "~4.17.5"
   },
   "engines": {
-    "node": "~6.9.5"
+    "node": "~14.21.0"
   },
   "gitHead": "96888d40ed380d2e6d25f7efe9020bf6332892bd",
   "homepage": "https://github.com/rockabox/ng-lodash",
@@ -45,12 +45,12 @@
   "scripts": {
     "test": "grunt dist"
   },
-  "version": "0.5.0",
+  "version": "0.6.0",
   "warnings": [
     {
       "code": "ENOTSUP",
       "required": {
-        "node": "~6.9.5"
+        "node": "~14.21.0"
       },
       "pkgid": "ng-lodash@0.5.0"
     }
